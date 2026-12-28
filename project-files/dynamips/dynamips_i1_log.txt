@@ -1,6 +1,0 @@
-Dec 28 01:41:37.289 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
-Dec 28 01:41:37.290 HYPERVISOR: Started on IP = localhost, TCP port = 55705.
-Dec 28 01:41:37.583 HYPERVISOR: exec_cmd: hypervisor version 
-Dec 28 01:41:37.583 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\thanh\GNS3\projects\GNS3_Project_BTL2\ConferenceNet\project-files\dynamips 
-Dec 28 01:41:37.589 GENERAL: working_dir=C:\Users\thanh\GNS3\projects\GNS3_Project_BTL2\ConferenceNet\project-files\dynamips
-Dec 28 01:41:37.589 HYPERVISOR: exec_cmd: ethsw create Switch1 
