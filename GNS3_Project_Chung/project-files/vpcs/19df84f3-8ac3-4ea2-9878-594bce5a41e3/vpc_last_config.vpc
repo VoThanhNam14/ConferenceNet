@@ -1,0 +1,9 @@
+# ============================================================
+# Organizer-Client (VLAN 30 - Mang Organizer) - Nguoi 4
+# IP tinh, dung dich vu dieu hanh noi bo.
+# VPCS gioi han hostname 12 ky tu -> dat ten ngan Org-Client.
+# ============================================================
+set pcname Org-Client
+ip 192.168.30.10/24 192.168.30.1
+ip dns 192.168.40.10
+show ip

@@ -1,0 +1,9 @@
+# ============================================================
+# Guest-Client (VLAN 10 - Mang Guest) - Nguoi 4
+# Nhan IP tu dong qua DHCP tu Core cua Nguoi 1.
+# Neu node khoi dong truoc Core thi go lai: ip dhcp
+# ============================================================
+set pcname Guest-Client
+sleep 3
+ip dhcp
+show ip

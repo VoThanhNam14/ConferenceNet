@@ -1,0 +1,16 @@
+# Bo kiem tra Guest-Client (VLAN 10) - Nguoi 4
+# Trong console Guest-Client go:  load test-guest.vpc
+# Yeu cau: Core (DHCP + ACL), DNS, Web/Internet Server da tich hop.
+echo === [GUEST] 1. Kiem tra IP nhan tu DHCP ===
+show ip
+echo === [GUEST] 2. Ping gateway VLAN 10 ===
+ping 192.168.10.1 -c 2
+echo === [GUEST] 3. DNS + ping ten mien ===
+ping www.conference.net -c 2
+echo === [GUEST] 4. TCP ping port 80 web ngoai (KY VONG: Connect) ===
+ping www.conference.net -3 -p 80 -c 1
+echo === [GUEST] 5. TCP ping port 80 dich vu noi bo (KY VONG: timeout) ===
+ping internal.conference.net -3 -p 80 -c 1
+echo === [GUEST] 6. Traceroute toi web ngoai ===
+trace 203.0.113.100
+echo === [GUEST] HOAN TAT BO KIEM TRA ===

@@ -1,0 +1,9 @@
+# ============================================================
+# Media-Client (VLAN 20 - Mang Media) - Nguoi 4
+# IP tinh de on dinh khi truyen video toi Recording Server.
+# DNS tro ve Internal Server (192.168.40.10).
+# ============================================================
+set pcname Media-Client
+ip 192.168.20.10/24 192.168.20.1
+ip dns 192.168.40.10
+show ip

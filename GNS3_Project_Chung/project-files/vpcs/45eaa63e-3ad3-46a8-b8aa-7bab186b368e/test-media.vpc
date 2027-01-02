@@ -1,0 +1,13 @@
+# Bo kiem tra Media-Client (VLAN 20) - Nguoi 4
+# Trong console Media-Client go:  load test-media.vpc
+echo === [MEDIA] 1. Kiem tra IP tinh + DNS ===
+show ip
+echo === [MEDIA] 2. Ping gateway VLAN 20 ===
+ping 192.168.20.1 -c 2
+echo === [MEDIA] 3. DNS + ping Recording Server (KY VONG: resolved) ===
+ping recording.conference.net -c 2
+echo === [MEDIA] 4. TCP ping Recording Server port 80 (KY VONG: Connect) ===
+ping recording.conference.net -3 -p 80 -c 1
+echo === [MEDIA] 5. TCP ping dich vu noi bo (KY VONG: timeout) ===
+ping internal.conference.net -3 -p 80 -c 1
+echo === [MEDIA] HOAN TAT BO KIEM TRA ===

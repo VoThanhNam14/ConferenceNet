@@ -1,0 +1,126 @@
+Executing the startup file
+
+
+
+
+DDD
+Can't find dhcp server
+
+
+NAME        : Guest-Client[1]
+IP/MASK     : 0.0.0.0/0
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+
+Guest-Client> show ip
+
+NAME        : Guest-Client[1]
+IP/MASK     : 0.0.0.0/0
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+
+Guest-Client> ip dhcp -d
+Opcode: 1 (REQUEST)
+Client IP Address: 0.0.0.0
+Your IP Address: 0.0.0.0
+Server IP Address: 0.0.0.0
+Gateway IP Address: 0.0.0.0
+Client MAC Address: 00:50:79:66:68:00
+Option 53: Message Type = Discover
+Option 12: Host Name = Guest-Client1
+Option 61: Client Identifier = Hardware Type=Ethernet MAC Address = 00:50:79:66:68:00
+
+Opcode: 1 (REQUEST)
+Client IP Address: 0.0.0.0
+Your IP Address: 0.0.0.0
+Server IP Address: 0.0.0.0
+Gateway IP Address: 0.0.0.0
+Client MAC Address: 00:50:79:66:68:00
+Option 53: Message Type = Discover
+Option 12: Host Name = Guest-Client1
+Option 61: Client Identifier = Hardware Type=Ethernet MAC Address = 00:50:79:66:68:00
+
+Opcode: 1 (REQUEST)
+Client IP Address: 0.0.0.0
+Your IP Address: 0.0.0.0
+Server IP Address: 0.0.0.0
+Gateway IP Address: 0.0.0.0
+Client MAC Address: 00:50:79:66:68:00
+Option 53: Message Type = Discover
+Option 12: Host Name = Guest-Client1
+Option 61: Client Identifier = Hardware Type=Ethernet MAC Address = 00:50:79:66:68:00
+
+show ip
+
+Can't find dhcp server
+
+
+Guest-Client> show ip
+
+NAME        : Guest-Client[1]
+IP/MASK     : 0.0.0.0/0
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+
+Guest-Client> set dump file
+
+dump flags: file
+
+
+Guest-Client> load test-guest.vpc
+
+Executing the file "test-guest.vpc"
+
+=== [GUEST] 1. Kiem tra IP nhan tu DHCP ===
+
+NAME        : Guest-Client[1]
+IP/MASK     : 0.0.0.0/0
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+=== [GUEST] 2. Ping gateway VLAN 10 ===
+host (192.168.10.1) not reachable
+
+=== [GUEST] 3. DNS + ping ten mien ===
+host (0.0.0.0) not reachable
+Cannot resolve www.conference.net
+
+=== [GUEST] 4. TCP ping port 80 web ngoai (KY VONG: Connect) ===
+host (0.0.0.0) not reachable
+Cannot resolve www.conference.net
+
+=== [GUEST] 5. TCP ping port 80 dich vu noi bo (KY VONG: timeout) ===
+host (0.0.0.0) not reachable
+Cannot resolve internal.conference.net
+
+=== [GUEST] 6. Traceroute toi web ngoai ===
+trace to 203.0.113.100, 8 hops max, press Ctrl+C to stop
+host (203.0.113.100) not reachable
+
+=== [GUEST] HOAN TAT BO KIEM TRA ===
+
+Guest-Client> set dump off
+
+dump flags: (none)
+
+
+Guest-Client> 

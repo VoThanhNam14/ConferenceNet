@@ -1,0 +1,63 @@
+Executing the startup file
+
+
+Checking for duplicate address...
+PC1 : 192.168.30.10 255.255.255.0 gateway 192.168.30.1
+
+
+
+NAME        : Org-Client[1]
+IP/MASK     : 192.168.30.10/24
+GATEWAY     : 192.168.30.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:02
+LPORT       : 20108
+RHOST:PORT  : 127.0.0.1:20109
+MTU:        : 1500
+
+
+Org-Client> show ip
+
+NAME        : Org-Client[1]
+IP/MASK     : 192.168.30.10/24
+GATEWAY     : 192.168.30.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:02
+LPORT       : 20108
+RHOST:PORT  : 127.0.0.1:20109
+MTU:        : 1500
+
+
+Org-Client> load test-org.vpc
+
+Executing the file "test-org.vpc"
+
+=== [ORGANIZER] 1. Kiem tra IP tinh + DNS ===
+
+NAME        : Org-Client[1]
+IP/MASK     : 192.168.30.10/24
+GATEWAY     : 192.168.30.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:02
+LPORT       : 20108
+RHOST:PORT  : 127.0.0.1:20109
+MTU:        : 1500
+
+=== [ORGANIZER] 2. Ping gateway VLAN 30 ===
+host (192.168.30.1) not reachable
+
+=== [ORGANIZER] 3. DNS + ping dich vu noi bo (KY VONG: resolved) ===
+host (192.168.30.1) not reachable
+Cannot resolve internal.conference.net
+
+=== [ORGANIZER] 4. TCP ping dich vu noi bo port 80 (KY VONG: Connect) ===
+host (192.168.30.1) not reachable
+Cannot resolve internal.conference.net
+
+=== [ORGANIZER] 5. TCP ping Recording Server (KY VONG: timeout) ===
+host (192.168.30.1) not reachable
+Cannot resolve recording.conference.net
+
+=== [ORGANIZER] HOAN TAT BO KIEM TRA ===
+
+Org-Client> 

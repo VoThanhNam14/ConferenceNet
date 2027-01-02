@@ -1,0 +1,63 @@
+Executing the startup file
+
+
+Checking for duplicate address...
+PC1 : 192.168.20.10 255.255.255.0 gateway 192.168.20.1
+
+
+
+NAME        : Media-Client[1]
+IP/MASK     : 192.168.20.10/24
+GATEWAY     : 192.168.20.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:01
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+
+Media-Client> show ip
+
+NAME        : Media-Client[1]
+IP/MASK     : 192.168.20.10/24
+GATEWAY     : 192.168.20.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:01
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+
+Media-Client> load test-media.vpc
+
+Executing the file "test-media.vpc"
+
+=== [MEDIA] 1. Kiem tra IP tinh + DNS ===
+
+NAME        : Media-Client[1]
+IP/MASK     : 192.168.20.10/24
+GATEWAY     : 192.168.20.1
+DNS         : 192.168.40.10  
+MAC         : 00:50:79:66:68:01
+LPORT       : 20106
+RHOST:PORT  : 127.0.0.1:20107
+MTU:        : 1500
+
+=== [MEDIA] 2. Ping gateway VLAN 20 ===
+host (192.168.20.1) not reachable
+
+=== [MEDIA] 3. DNS + ping Recording Server (KY VONG: resolved) ===
+host (192.168.20.1) not reachable
+Cannot resolve recording.conference.net
+
+=== [MEDIA] 4. TCP ping Recording Server port 80 (KY VONG: Connect) ===
+host (192.168.20.1) not reachable
+Cannot resolve recording.conference.net
+
+=== [MEDIA] 5. TCP ping dich vu noi bo (KY VONG: timeout) ===
+host (192.168.20.1) not reachable
+Cannot resolve internal.conference.net
+
+=== [MEDIA] HOAN TAT BO KIEM TRA ===
+
+Media-Client> 
